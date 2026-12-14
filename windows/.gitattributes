@@ -1,2 +1,4 @@
-windows/runner/** linguist-vendored
-windows/flutter/** linguist-vendored
+windows/** linguist-vendored
+linux/** linguist-vendored
+*.cmake linguist-vendored
+CMakeLists.txt linguist-vendored
